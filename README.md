@@ -1,7 +1,7 @@
 # DASHBOARD OPS 
 ### Sistem Operasional dan Administrasi Sekolah
 
-OPS SMA Plus Al Aqsha merupakan aplikasi berbasis web yang dikembangkan untuk membantu pengelolaan agenda kerja, kalender kegiatan, dan administrasi operasional sekolah secara terpusat.
+DASHBOARD OPS merupakan aplikasi berbasis web yang dikembangkan untuk membantu pengelolaan agenda kerja, kalender kegiatan, dan administrasi operasional sekolah secara terpusat.
 
 Aplikasi ini dirancang untuk mendukung efektivitas kerja administrasi sekolah, mempermudah pemantauan kegiatan, serta membantu pengelolaan tugas dan program sekolah secara sistematis.
 
